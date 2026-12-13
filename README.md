@@ -76,7 +76,7 @@ Application Flow
 6.	Nodemailer sends password reset emails when requested.
 
 5.  Setup and Installation
-step 1:Install prerequisites
+-- Install prerequisites
 Install the following software:
 •	Node.js and npm: https://nodejs.org/
 •	MongoDB Community Server: https://www.mongodb.com/try/download/community
@@ -89,13 +89,13 @@ node -v
 npm -v
 git --version
 
-step 2: Clone the GitHub Repository
+-- Clone the GitHub Repository
 Open a terminal and execute:
 git clone https://github.com/bhavikakadem/CareerTrack.git
 Navigate into the project folder:
 cd CareerTrack
 
-Step 3: Install Backend Dependencies
+-- Install Backend Dependencies
 Navigate to the server directory:
 cd server
 Initialize npm only if the server does not already contain a package.json file:
@@ -105,7 +105,7 @@ npm install express mongoose cors dotenv bcryptjs jsonwebtoken nodemailer
 Install development dependencies if using nodemon:
 npm install --save-dev nodemon
 
-Step 4: Configure Backend Environment Variables
+-- Configure Backend Environment Variables
 Create a .env file inside the server folder.
 Add the following configuration:
 PORT=5000
@@ -116,14 +116,14 @@ EMAIL_PASS=your_gmail_app_password
 Replace the sample values with your own credentials.
 Make sure MongoDB is running before starting the backend.
 
-Step 5: Install Frontend Dependencies
+-- Install Frontend Dependencies
 Open another terminal from the project root:
 cd client
 Install the frontend dependencies:
 npm install
 The frontend dependencies are managed through the existing client/package.json.
 
-Step 6: Start the Backend Server
+-- Start the Backend Server
 Open a terminal:
 cd server
 npm start
@@ -132,7 +132,7 @@ npm run dev
 The backend runs at:
 http://localhost:5000
 
-Step 7: Start the Frontend Application
+-- Start the Frontend Application
 Open another terminal:
 cd client
 npm run dev
