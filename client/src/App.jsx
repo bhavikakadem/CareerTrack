@@ -737,13 +737,6 @@ const exportToCSV = () => {
                         >
                           Edit
                         </button>{' '}
-
-                        <button type="button"
-                        className="profile-option delete-account-option"
-                        onClick={deleteAccount}>
-                        <Trash2 size={18} />
-                        Delete Account
-                        </button>
                       </td>
                     </tr>
                   ))}
