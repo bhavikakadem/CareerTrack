@@ -143,9 +143,9 @@ Open this URL in your browser to access CareerTrack
 
 6. Running the Application
 Make sure the following services are running:
-1.	MongoDB database.
-2.	Node.js backend server.
-3.	React frontend development server.
+-- MongoDB database.
+-- Node.js backend server.
+-- React frontend development server.
 The application can now be accessed through:
 •	Frontend: http://localhost:5173
 •	Backend: http://localhost:5000
