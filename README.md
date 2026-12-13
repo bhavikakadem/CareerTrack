@@ -140,6 +140,7 @@ The Vite development server will display a local URL, usually:
 http://localhost:5173
 Open this URL in your browser to access CareerTrack
 
+
 6. Running the Application
 Make sure the following services are running:
 1.	MongoDB database.
