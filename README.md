@@ -8,7 +8,7 @@ Users can create an account, log in securely, add and manage applications, monit
    - User Authentication: Secure registration and login using JWT and bcrypt password hashing.
    - Application Management: Add, view, edit, and delete job or internship applications.
    - Dashboard: View application statistics and progress
-   - Search and Filter: Find applications based on relevant details and status.
+   - Search and Filter: Find applications based on relevant details and status. 
    - Data Visualization: Display application insights through charts.
    - CSV Export: Export application records.
    - Profile Management: Manage profile information and profile photo.
