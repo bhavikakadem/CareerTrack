@@ -4,7 +4,7 @@ CareerTrack - Job & Internship Application Tracker
 CareerTrack is a MERN stack web application designed to help job seekers manage and track their job and internship applications in one place.
 Users can create an account, log in securely, add and manage applications, monitor application progress, and view dashboard statistics.
 
-2. Features and Functionality
+2. Features and Functionality 
    - User Authentication: Secure registration and login using JWT and bcrypt password hashing.
    - Application Management: Add, view, edit, and delete job or internship applications.
    - Dashboard: View application statistics and progress
