@@ -168,6 +168,7 @@ The following section should document the specific tasks actually completed usin
    - Authentication Code Review: Authentication Code Understanding: Used Code0 to understand and review the registration and login implementation. I independently      checked the authentication flow by testing user registration and login.
    - API Review: Used Code0 to investigate Express.js API routes and understand how frontend requests interact with backend endpoints. I verified the API               functionality by running the application and checking the responses.
    - Bug Investigation: Used Code0 to investigate a development issue and explore possible solutions. I tested the relevant functionality after making changes to       check whether the issue was resolved.
+     
 Outcome: Code0 helped me understand parts of the codebase, investigate API-related issues and improve my debugging approach. I independently tested the application's major workflows.
 
 10. Future Enhancements
