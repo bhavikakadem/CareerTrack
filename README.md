@@ -150,7 +150,7 @@ The application can now be accessed through:
 •	Frontend: http://localhost:5173
 •	Backend: http://localhost:5000
 
-7.  Screenshots
+7. Screenshots
    The Project screenshots are added in the screeshots file. It consits of pages like
    - Login Page
    - Registration Page
